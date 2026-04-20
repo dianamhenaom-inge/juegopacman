@@ -1,0 +1,2 @@
+# juegopacman
+Desarrollará las bases para un juego pacman, usando programación orientada a objetos.
